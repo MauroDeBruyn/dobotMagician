@@ -15,6 +15,6 @@ dType.SetWAITCmd(api, 1000, isQueued=0)
 # waitTime: Delay in ms
 # isQueued: 0 = execute immediately; 1 = add to the command queue. The default is 0
 
-print("Conveyor stoppen")
+print("Stop Conveyor")
 
 dType.SetEMotor(api, 0, 1, 0, 0)

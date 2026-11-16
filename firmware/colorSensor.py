@@ -1,4 +1,4 @@
-# Enable color Sensor
+#Enable color Sensor
 dType.SetColorSensor(api, 1, 1, version=1) 
 # Parameters: 
 # Api: api

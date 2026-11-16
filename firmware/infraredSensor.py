@@ -1,4 +1,4 @@
-# Enable IR Sensor
+#Enable IR Sensor
 dType.SetInfraredSensor(api, 1, 2, version=1) 
 # Parameters: 
 # Api: api
